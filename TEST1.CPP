@@ -32,7 +32,7 @@ int main() {
 using namespace std;
 
 int main() {
-    int n, k, q = INT_MIN;;
+    int n, k, q ;
 
     cout << "Size of array: ";
     cin >> n;
